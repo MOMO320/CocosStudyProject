@@ -1,0 +1,10 @@
+# ninja log v6
+9	53	7953761112376681	Game/CMakeFiles/Game.dir/main.cpp.obj	11dc37f1037817a6
+5	303	7953761112376681	Engine/CMakeFiles/Engine.dir/Core/Application.cpp.obj	9a996df88f2fc652
+303	339	7953761115465134	Engine/Engine.lib	2d7d858e83c55082
+339	545	7953761115821114	Game/Game.exe	ab2eda7a5798384d
+18	325	7963836905515272	Game/CMakeFiles/Game.dir/main.cpp.obj	11dc37f1037817a6
+14	564	7963836905515272	Engine/CMakeFiles/Engine.dir/Core/Director.cpp.obj	463efd60aea0d075
+8	566	7963836905354541	Engine/CMakeFiles/Engine.dir/Core/Application.cpp.obj	9a996df88f2fc652
+566	624	7963836910909429	Engine/Engine.lib	90ee0147e8b788c7
+624	824	7963836911583781	Game/Game.exe	ab2eda7a5798384d

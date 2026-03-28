@@ -1,0 +1,8 @@
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/Engine/CMakeFiles/Engine.dir
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/Engine/CMakeFiles/edit_cache.dir
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/Engine/CMakeFiles/rebuild_cache.dir
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/Game/CMakeFiles/Game.dir
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/Game/CMakeFiles/edit_cache.dir
+C:/Users/yoodu/Desktop/CocosStudyProject/cocosStudyProjecxt/out/build/x64-debug/Game/CMakeFiles/rebuild_cache.dir
